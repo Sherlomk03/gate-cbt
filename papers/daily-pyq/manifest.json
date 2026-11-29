@@ -3,6 +3,12 @@
   "startDate": "2026-11-21",
   "papers": [
     {
+      "date": "2026-12-03",
+      "id": "gate-daily-pyq-2026-12-03",
+      "file": "2026-12-03.json",
+      "repeatCount": 31
+    },
+    {
       "date": "2026-12-02",
       "id": "gate-daily-pyq-2026-12-02",
       "file": "2026-12-02.json",
