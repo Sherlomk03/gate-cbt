@@ -49,7 +49,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q26",
-      "questionNumber": 26
+      "questionNumber": 26,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Determinant and invertibility",
+        "mathFormula": "\\det M=5b+a+3",
+        "steps": [
+          "Expand along the first row: 2(3b) − b + (a+3).",
+          "For A, the determinant is 0; for B it is 6; for C it is 0; for D it is −11.5.",
+          "Only B and D give a nonzero determinant."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 59,
@@ -78,7 +89,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EC_Keys.pdf",
       "sourceId": "GATE 2025 EC Q59",
-      "questionNumber": 59
+      "questionNumber": 59,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Orthogonal projection",
+        "mathFormula": "x_*=\\frac{a^Tb}{a^Ta}=\\frac{3\\sqrt2}{2}",
+        "steps": [
+          "Minimize the squared norm x²+(x−3√2)².",
+          "Differentiate: 4x−6√2=0.",
+          "At the minimizer the squared residual is 9, hence the norm is 3.00."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 11,
@@ -107,7 +129,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q11",
-      "questionNumber": 11
+      "questionNumber": 11,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Least-squares projection",
+        "mathFormula": "\\alpha=\\frac{v_2^Tv_1}{v_2^Tv_2}=\\frac4{14}=\\frac27",
+        "steps": [
+          "The minimizing error is perpendicular to v₂.",
+          "The dot product is 2×1+1×2+3×0=4.",
+          "The squared length of v₂ is 4+1+9=14."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 13,
@@ -136,7 +169,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q13",
-      "questionNumber": 13
+      "questionNumber": 13,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Complex roots",
+        "mathFormula": "w_k=2e^{j(\\pi/8+k\\pi/2)},\\quad k=0,1,2,3",
+        "steps": [
+          "Write 16j in polar form with argument π/2+2kπ.",
+          "Take the fourth root of magnitude and divide the argument by four.",
+          "Allowed angles are π/8, 5π/8, 9π/8 and 13π/8. The angle 2π/8 is not allowed."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 14,
@@ -165,7 +209,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q14",
-      "questionNumber": 14
+      "questionNumber": 14,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Residue theorem",
+        "mathFormula": "\\oint_C f(z)\\,dz=2\\pi j\\frac{1+j}{2j}=\\pi(1+j)",
+        "steps": [
+          "Factor the denominator as (z+1−j)(z+1+j).",
+          "The contour is centered at −1+j; only this pole lies inside the radius 1/2.",
+          "At that pole the residue is (1+j)/(2j). Multiply by 2πj for the counterclockwise contour."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 38,
@@ -194,7 +249,17 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q38",
-      "questionNumber": 38
+      "questionNumber": 38,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Trace of an outer product",
+        "mathFormula": "\\operatorname{tr}(xx^T)=\\sum_i x_i^2=x^Tx=l^2",
+        "steps": [
+          "The diagonal entries of xxᵀ are the squares of the vector components.",
+          "Sum the diagonal entries to obtain the squared Euclidean norm."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 12,
@@ -223,7 +288,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
       "sourceId": "GATE 2022 EC Q12",
-      "questionNumber": 12
+      "questionNumber": 12,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Consistency of linear equations",
+        "mathFormula": "a_2=-a_1,\\qquad b_2\\ne-b_1",
+        "steps": [
+          "The second coefficient row is the negative of the first.",
+          "The first right-hand side is 1, so the second would need to be −1, not 3.",
+          "The equations contradict each other; no solution exists."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 35,
@@ -252,7 +328,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "sourceId": "GATE 2026 EE Q35",
-      "questionNumber": 35
+      "questionNumber": 35,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Skew-symmetric quadratic form",
+        "mathFormula": "x^TAx=(x^TAx)^T=x^TA^Tx=-x^TAx",
+        "steps": [
+          "The quadratic form is a real scalar and equals its transpose.",
+          "Since Aᵀ=−A, the scalar equals its own negative.",
+          "Therefore it is zero."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 55,
@@ -281,7 +368,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "sourceId": "GATE 2026 EE Q55",
-      "questionNumber": 55
+      "questionNumber": 55,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Orthogonal matrices",
+        "mathFormula": "A^TA=I,\\quad (\\det A)^2=1",
+        "steps": [
+          "Taking determinants gives det A=±1.",
+          "Orthogonality preserves the complex Euclidean norm, so every eigenvalue has modulus one.",
+          "For real vectors, (Ax)ᵀ(Ay)=xᵀAᵀAy=xᵀy. Norms and inner products are preserved.",
+          "A, B and D are true; C is false."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 56,
@@ -310,7 +409,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "sourceId": "GATE 2026 EE Q56",
-      "questionNumber": 56
+      "questionNumber": 56,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Unique solution and full rank",
+        "mathFormula": "\\operatorname{rank}(A)=n,\\quad (A^m)^{-1}=(A^{-1})^m",
+        "steps": [
+          "A square system with a unique solution must have a trivial null space.",
+          "A is invertible and every positive integer power is invertible.",
+          "All powers have rank n, and the augmented matrix also has rank n.",
+          "A, B and C are true."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 30,
@@ -368,7 +479,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q39",
-      "questionNumber": 39
+      "questionNumber": 39,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Series RL and RC phase angles",
+        "mathFormula": "\\tan\\theta_1\\tan\\theta_2=\\frac{1}{\\omega CR_C}\\frac{\\omega L}{R_L}=1",
+        "steps": [
+          "The current lead of the RC branch has tangent 1/(ωCR_C); the current lag of the RL branch has tangent ωL/R_L.",
+          "Complementary angles have a product of tangents equal to one.",
+          "Thus R_C R_L=L/C=1 Ω²."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 51,
@@ -397,7 +519,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q51",
-      "questionNumber": 51
+      "questionNumber": 51,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Cascade of two-port matrices",
+        "mathFormula": "\\begin{bmatrix}1&R\\\\0&1\\end{bmatrix}\\begin{bmatrix}1&0\\\\1/R&1\\end{bmatrix}\\begin{bmatrix}1&R\\\\0&1\\end{bmatrix}=\\begin{bmatrix}2&3R\\\\1/R&2\\end{bmatrix}",
+        "steps": [
+          "Represent the two series resistors and central shunt resistor by their ABCD matrices.",
+          "Multiply in physical cascade order.",
+          "With R=1000 Ω, A=D=2, B=3000 Ω and C=0.001 S."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 19,
@@ -542,7 +675,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "sourceId": "GATE 2026 EE Q23",
-      "questionNumber": 23
+      "questionNumber": 23,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Linear circuit elements",
+        "mathFormula": "v_R=Ri,\\quad v_L=L\\frac{di}{dt},\\quad i_C=C\\frac{dv}{dt}",
+        "steps": [
+          "For constant ideal R, L and C the constitutive equations are linear.",
+          "The diode has a nonlinear current-voltage characteristic.",
+          "Therefore R, L and C only are linear."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 24,
@@ -658,7 +802,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q40",
-      "questionNumber": 40
+      "questionNumber": 40,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Closed-loop pole placement",
+        "mathFormula": "(s+1)(s+2)+K(s+\\alpha)=s^2+6s+14",
+        "steps": [
+          "The desired conjugate poles give (s+3)²+5=s²+6s+14.",
+          "Expand the unity-feedback characteristic polynomial: s²+(3+K)s+2+Kα.",
+          "Match coefficients: K=3 and Kα=12, hence α=4."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 41,
@@ -687,7 +842,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q41",
-      "questionNumber": 41
+      "questionNumber": 41,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "State-space transfer function",
+        "mathFormula": "H(s)=C(sI-A)^{-1}B=\\frac{3s+5}{s^2+4s+6}",
+        "steps": [
+          "With zero initial conditions, X=(sI−A)⁻¹BU.",
+          "The determinant of sI−A is s(s+4)+6.",
+          "Multiplying the inverse by B gives the numerator vector [2s, 8]ᵀ; multiplying by C gives 3s+5."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 59,
@@ -803,7 +969,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EC_Keys.pdf",
       "sourceId": "GATE 2025 EC Q36",
-      "questionNumber": 36
+      "questionNumber": 36,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Integral versus PD control",
+        "mathFormula": "10s^3+K_I=0;\\qquad 10s^2+K_Ds+K_P=0",
+        "steps": [
+          "With integral control the cubic has zero s² and s coefficients, so it cannot be Hurwitz for positive K_I.",
+          "With PD control the characteristic polynomial is second order with all coefficients positive.",
+          "Positive K_P and K_D therefore give stable poles. Both statements are true."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 29,
@@ -861,7 +1038,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "sourceId": "GATE 2026 EE Q52",
-      "questionNumber": 52
+      "questionNumber": 52,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "State matrix characteristic polynomial",
+        "mathFormula": "\\det(sI-A)=s^2-as+ab=(s+2)^2+9",
+        "steps": [
+          "The desired polynomial is s²+4s+13.",
+          "Match −a=4 and ab=13.",
+          "Thus a=−4 and b=−13/4=−3.25."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 53,
@@ -890,7 +1078,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "sourceId": "GATE 2026 EE Q53",
-      "questionNumber": 53
+      "questionNumber": 53,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Similarity transformation",
+        "mathFormula": "A_z=TAT^{-1}=\\begin{bmatrix}4&9\\\\-2&-3\\end{bmatrix}",
+        "steps": [
+          "For z=Tx, substitute x=T⁻¹z into the original equations.",
+          "T⁻¹ has rows [0,−1] and [1,2].",
+          "Compute B_z=TB=[4,−1]ᵀ and C_z=CT⁻¹=[2,3].",
+          "These matrices match option C."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 17,
@@ -948,7 +1148,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q25",
-      "questionNumber": 25
+      "questionNumber": 25,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Quasi-Fermi level separation",
+        "mathFormula": "E_{Fn}-E_{Fp}=qV_F",
+        "steps": [
+          "The applied forward voltage determines the quasi-Fermi energy separation under the ideal junction relation.",
+          "A charge of one electron traversing 2 V gains 2 eV.",
+          "The requested quantity is energy, not voltage."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 53,
@@ -1096,7 +1307,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EC_Keys.pdf",
       "sourceId": "GATE 2025 EC Q29",
-      "questionNumber": 29
+      "questionNumber": 29,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Ideal operational amplifier",
+        "mathFormula": "R_{in}\\to\\infty,\\quad R_{out}=0,\\quad A_d\\to\\infty,\\quad A_{cm}=0",
+        "steps": [
+          "An ideal op-amp draws no input current and has zero output resistance.",
+          "Its differential gain is infinite and common-mode gain is zero.",
+          "A and C are correct."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     },
     {
       "number": 33,
@@ -1183,7 +1405,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EE_Keys.pdf",
       "sourceId": "GATE 2025 EE Q16",
-      "questionNumber": 16
+      "questionNumber": 16,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "MOSFET amplifier phase",
+        "mathFormula": "A_{v,CS}\\approx-g_mR_D,\\qquad A_{v,CG}\\approx+g_mR_D",
+        "steps": [
+          "In a common-source stage, increasing gate voltage increases drain current and reduces drain voltage.",
+          "In a common-gate stage, increasing source voltage reduces gate-source voltage and drain current, increasing drain voltage.",
+          "Common source is inverting; common gate is non-inverting."
+        ],
+        "reference": "Repository official question extract and recorded official final key; algebra independently checked."
+      }
     }
   ],
   "revisionId": "2026-12-07-control-ec70-v1",
