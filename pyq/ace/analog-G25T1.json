@@ -1,0 +1,531 @@
+{
+  "testCode": "G25T1",
+  "subject": "Analog Electronics",
+  "branch": "ECE",
+  "questionCount": 15,
+  "totalMarks": 25,
+  "questions": [
+    {
+      "id": "ACE-ANALOG-G25T1-Q01",
+      "sourceId": "ACE Analog Electronics G25T1 Q1",
+      "branch": "ACE ECE",
+      "questionNumber": 1,
+      "subject": "Analog Electronics",
+      "topic": "Small-signal amplifier gain",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "NAT",
+      "marks": 1,
+      "officialKey": "0.895 to 0.905",
+      "stem": "The small-signal model of an amplifier is shown. Find V₀/Vₛ. Circuit: ideal source Vₛ to ground; controlled current source 9 mS·Vₓ directed from ground into output node V₀; 1 kΩ from V₀ to ground; Vₓ=Vₛ−V₀.",
+      "options": [],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Small-signal amplifier gain",
+        "mathFormula": "V_o=9(V_s-V_o)\\Rightarrow V_o/V_s=0.9",
+        "steps": [
+          "Write KCL at output: V₀/1 kΩ=9 mS(Vₛ−V₀).",
+          "Rearrange 10V₀=9Vₛ."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q02",
+      "sourceId": "ACE Analog Electronics G25T1 Q2",
+      "branch": "ACE ECE",
+      "questionNumber": 2,
+      "subject": "Analog Electronics",
+      "topic": "Diode DC analysis",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "NAT",
+      "marks": 1,
+      "officialKey": "1.995 to 2.005",
+      "stem": "The ON voltage of diode is 0.7 V. Find DC current through diode in mA. Circuit: 2.7 mA current source injects into diode anode node, cathode grounded. Node connects through 2 kΩ to a 100 mV sin ωt voltage source and through two series 1 kΩ resistors to ground.",
+      "options": [],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Diode DC analysis",
+        "mathFormula": "I_D=2.7-0.7/2-0.7/2=2\\,\\mathrm{mA}",
+        "steps": [
+          "For DC the sinusoidal source has zero voltage.",
+          "Assume diode on; node is 0.7 V. Each 2 kΩ path draws 0.35 mA.",
+          "KCL gives 2 mA; positive current confirms conduction."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q03",
+      "sourceId": "ACE Analog Electronics G25T1 Q3",
+      "branch": "ACE ECE",
+      "questionNumber": 3,
+      "subject": "Analog Electronics",
+      "topic": "Inverting summing amplifier",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "NAT",
+      "marks": 1,
+      "officialKey": "0 to 0",
+      "stem": "Considering op-amp ideal, find output voltage V₀ in mV. Non-inverting input grounded; +20 mV through 1 kΩ and −40 mV through 2 kΩ feed inverting input; 10 kΩ feedback.",
+      "options": [],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Inverting summing amplifier",
+        "mathFormula": "V_o=-10\\,\\mathrm{k}\\Omega(20\\,\\mathrm{mV}/1\\,\\mathrm{k}\\Omega-40\\,\\mathrm{mV}/2\\,\\mathrm{k}\\Omega)=0",
+        "steps": [
+          "Virtual ground at inverting input.",
+          "The two input currents cancel, so feedback current and output voltage are zero."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q04",
+      "sourceId": "ACE Analog Electronics G25T1 Q4",
+      "branch": "ACE ECE",
+      "questionNumber": 4,
+      "subject": "Analog Electronics",
+      "topic": "Feedback topology",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MCQ",
+      "marks": 1,
+      "officialKey": "A",
+      "stem": "Identify feedback topology. Two cascaded common-emitter BJT stages: Q₁ base receives input, its collector drives Q₂ base; Q₂ collector is output. Q₁ emitter connects to ground via R_E and to output via R_f.",
+      "options": [
+        "Voltage-series",
+        "Current-series",
+        "Current-shunt",
+        "Voltage-shunt"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Feedback topology",
+        "mathFormula": "v_{be1}=v_i-v_f",
+        "steps": [
+          "Feedback network samples output voltage at Q₂ collector.",
+          "Feedback returns to Q₁ emitter and subtracts from base input voltage; series mixing.",
+          "Voltage-series feedback."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q05",
+      "sourceId": "ACE Analog Electronics G25T1 Q5",
+      "branch": "ACE ECE",
+      "questionNumber": 5,
+      "subject": "Analog Electronics",
+      "topic": "Op-amp slew rate",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MSQ",
+      "marks": 1,
+      "officialKey": "B;D",
+      "stem": "For step input, the output response of an op-amp ramps from −10 V to +10 V; the interval from −9 V to +9 V is 1 μs. Which statements are correct?",
+      "options": [
+        "Maximum and minimum output voltages due to step response are ±9 V",
+        "Slew rate = 18 V/μs",
+        "Slew rate doubles if time changes from 1 μs to 5 μs",
+        "Op-amp is practical"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Op-amp slew rate",
+        "mathFormula": "SR=\\frac{9-(-9)}{1\\,\\mu s}=18\\,\\mathrm{V}/\\mu s",
+        "steps": [
+          "The actual limits are ±10 V, not ±9 V.",
+          "The 10–90% ramp slope is 18 V/μs. Increasing transition duration at fixed swing decreases slope.",
+          "Finite slew rate indicates a practical op-amp."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q06",
+      "sourceId": "ACE Analog Electronics G25T1 Q6",
+      "branch": "ACE ECE",
+      "questionNumber": 6,
+      "subject": "Analog Electronics",
+      "topic": "Cascaded summing amplifiers",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "A",
+      "stem": "Find R₁ and R₃ for V₀=2V₁+6V₂−V₃. First grounded-noninverting summing amplifier: V₁ through R₁, V₂ through 12 kΩ, feedback 36 kΩ. Second: first output through 15 kΩ, V₃ through R₃, feedback 30 kΩ; non-inverting input grounded.",
+      "options": [
+        "36 kΩ & 30 kΩ",
+        "12 kΩ & 15 kΩ",
+        "36 kΩ & 15 kΩ",
+        "12 kΩ & 30 kΩ"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Cascaded summing amplifiers",
+        "mathFormula": "V_o=(72/R_1)V_1+6V_2-(30/R_3)V_3",
+        "steps": [
+          "Use resistances in kΩ. First stage output is −36V₁/R₁−3V₂.",
+          "Second stage output is −2 times first output minus 30V₃/R₃.",
+          "Match coefficients: R₁=36 kΩ and R₃=30 kΩ."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q07",
+      "sourceId": "ACE Analog Electronics G25T1 Q7",
+      "branch": "ACE ECE",
+      "questionNumber": 7,
+      "subject": "Analog Electronics",
+      "topic": "MOSFET current mirror output resistance",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "D",
+      "stem": "Find small-signal output resistance looking into drain of M₂. Identical MOS transistors, V_GS=2 V, V_th=1 V, K_n W/L=2 mA/V², λ=0.01 V⁻¹. M₁ diode-connected through R to 12 V, M₂ gate tied to M₁ gate; sources grounded.",
+      "options": [
+        "1 kΩ",
+        "5 kΩ",
+        "10 kΩ",
+        "100 kΩ"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "MOSFET current mirror output resistance",
+        "mathFormula": "I_D=\\tfrac12(2)(2-1)^2=1\\,\\mathrm{mA},\\quad r_o=\\frac1{\\lambda I_D}=100\\,\\mathrm{k}\\Omega",
+        "steps": [
+          "Use saturation square law with the stated transconductance parameter.",
+          "With fixed gate bias and grounded source, output resistance is r_o.",
+          "Neglect channel-length modulation in calculating bias current, but retain λ for r_o."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q08",
+      "sourceId": "ACE Analog Electronics G25T1 Q8",
+      "branch": "ACE ECE",
+      "questionNumber": 8,
+      "subject": "Analog Electronics",
+      "topic": "MOSFET current mirror ratio",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "D",
+      "stem": "Neglect channel-length modulation. Find I_D2/I_Ref for two MOSFETs with common gate and grounded sources; M₁ is diode-connected and fed through R_D from V_DD; M₂ supplies I_D2.",
+      "options": [
+        "(W/L)₁/(W/L)₂",
+        "(W/L)₂−(W/L)₁",
+        "(W/L)₂+(W/L)₁",
+        "(W/L)₂/(W/L)₁"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "MOSFET current mirror ratio",
+        "mathFormula": "\\frac{I_{D2}}{I_{Ref}}=\\frac{(W/L)_2}{(W/L)_1}",
+        "steps": [
+          "Assume both devices are in saturation and matched in process and threshold.",
+          "Common V_GS means equal overdrive voltage.",
+          "Divide the square-law currents; only aspect ratios remain."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q09",
+      "sourceId": "ACE Analog Electronics G25T1 Q9",
+      "branch": "ACE ECE",
+      "questionNumber": 9,
+      "subject": "Analog Electronics",
+      "topic": "Common-base amplifier input resistance",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "A",
+      "stem": "Find input resistance of common-base BJT amplifier. V_BE(on)=0.6 V, V_CE(sat)=0.3 V, β=150, V_T=26 mV, Early voltage very high; C₁,C₂,C_B large. 12 V supply; base divider 6.7 kΩ upper, 5.3 kΩ lower; collector 4 kΩ, emitter 4.7 kΩ; base AC grounded; signal coupled to emitter.",
+      "options": [
+        "25.68 Ω",
+        "12.84 Ω",
+        "51.36 Ω",
+        "1024.72 Ω"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Common-base amplifier input resistance",
+        "mathFormula": "R_{in}\\approx (V_T/I_E)\\parallel4.7\\,\\mathrm{k}\\Omega",
+        "steps": [
+          "Base divider gives approximately 5.3 V, emitter approximately 4.7 V, and I_E approximately 1 mA.",
+          "The common-base small-signal emitter resistance is V_T/I_E, approximately 26 Ω.",
+          "Including divider loading gives about 26 Ω as well; parallel 4.7 kΩ has negligible effect. Nearest listed choice is 25.68 Ω. The exact value differs slightly from the option."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q10",
+      "sourceId": "ACE Analog Electronics G25T1 Q10",
+      "branch": "ACE ECE",
+      "questionNumber": 10,
+      "subject": "Analog Electronics",
+      "topic": "Two-stage ideal op-amp gain",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "NAT",
+      "marks": 2,
+      "officialKey": "0.995 to 1.005",
+      "stem": "Find |V₀/Vᵢ|. A1: Vᵢ to inverting through 10 kΩ, feedback 10 kΩ, Vᵢ to non-inverting through 5 kΩ. A2: A1 output through 5 kΩ to inverting, feedback 10 kΩ, non-inverting fed by divider 10 kΩ from Vᵢ and 5 kΩ to ground.",
+      "options": [],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Two-stage ideal op-amp gain",
+        "mathFormula": "V_{A1}=V_i,\\quad V_o=3(V_i/3)-2V_i=-V_i",
+        "steps": [
+          "A1 non-inverting input is Vᵢ; its inverting resistor has no voltage across it, so A1 output equals Vᵢ.",
+          "A2 non-inverting input is Vᵢ/3.",
+          "KCL gives output −Vᵢ; gain magnitude is one."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q11",
+      "sourceId": "ACE Analog Electronics G25T1 Q11",
+      "branch": "ACE ECE",
+      "questionNumber": 11,
+      "subject": "Analog Electronics",
+      "topic": "High-frequency amplifier response",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "B",
+      "stem": "Find upper 3-dB frequency of shown high-frequency model. Ideal voltage source Vₛ drives input node with 2.5 kΩ and 10 pF to ground. 5 pF bridges input and output. Output has controlled current source 40 mS·Vᵢ to ground, C_L=100 pF, R_L=3 kΩ to ground. β=100, V_BE=0.7 V, V_A=∞, V_T=25 mV.",
+      "options": [
+        "103.57 kHz",
+        "505.32 kHz",
+        "10.36 MHz",
+        "50.53 MHz"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "High-frequency amplifier response",
+        "mathFormula": "f_p=\\frac1{2\\pi(3\\,\\mathrm{k}\\Omega)(105\\,\\mathrm{pF})}\\approx505.25\\,\\mathrm{kHz}",
+        "steps": [
+          "Input voltage is fixed by ideal source; input shunt elements do not introduce a pole.",
+          "For natural response short the input source, so bridging 5 pF appears in parallel with 100 pF at output.",
+          "The output pole is approximately 505 kHz; feedforward zero is far above this pole. Nearest option B."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q12",
+      "sourceId": "ACE Analog Electronics G25T1 Q12",
+      "branch": "ACE ECE",
+      "questionNumber": 12,
+      "subject": "Analog Electronics",
+      "topic": "Zener voltage regulator",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "D",
+      "stem": "Find Rₛ and maximum Zener power, ideal Zener. 16 V input through Rₛ to output; 12 V Zener across load; load current 0 to 200 mA.",
+      "options": [
+        "140 Ω, 2.6 W",
+        "40 Ω, 2 W",
+        "70 Ω, 1.6 W",
+        "20 Ω, 2.4 W"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Zener voltage regulator",
+        "mathFormula": "R_s=(16-12)/0.2=20\\,\\Omega,\\quad P_{Z,max}=12(0.2)=2.4\\,W",
+        "steps": [
+          "At maximum load choose minimum Zener current zero (ideal boundary).",
+          "At no load all resistor current flows through Zener.",
+          "Maximum dissipation is 2.4 W."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q13",
+      "sourceId": "ACE Analog Electronics G25T1 Q13",
+      "branch": "ACE ECE",
+      "questionNumber": 13,
+      "subject": "Analog Electronics",
+      "topic": "LC resonance",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "NAT",
+      "marks": 2,
+      "officialKey": "3.77 to 3.79",
+      "stem": "Resonant frequency of an LC circuit is 5 MHz. If capacitance increases by 75%, find new resonant frequency in MHz.",
+      "options": [],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "LC resonance",
+        "mathFormula": "f'=\\frac{5}{\\sqrt{1.75}}=3.77964\\,\\mathrm{MHz}",
+        "steps": [
+          "Inductance unchanged; resonance scales inversely with square root of capacitance.",
+          "Substitute C′=1.75C."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q14",
+      "sourceId": "ACE Analog Electronics G25T1 Q14",
+      "branch": "ACE ECE",
+      "questionNumber": 14,
+      "subject": "Analog Electronics",
+      "topic": "Diode DC bias and dynamic resistance",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "D",
+      "stem": "Find DC diode current and ON resistance, with cut-in voltage 0.6 V and thermal voltage 25 mV. Circuit: +10 V through 10 kΩ to diode anode, cathode grounded; AC source 100 cos ωt mV through 50 Ω and 10 μF capacitor into anode.",
+      "options": [
+        "0, ∞",
+        "0.94 mA, 25 Ω",
+        "1.06 mA, 24.5 Ω",
+        "0.937 mA, 26.6 Ω"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Diode DC bias and dynamic resistance",
+        "mathFormula": "I_D\\approx(10-0.6)/10\\,\\mathrm{k}\\Omega=0.94\\,\\mathrm{mA},\\quad r_d=25\\,\\mathrm{mV}/I_D\\approx26.6\\,\\Omega",
+        "steps": [
+          "Coupling capacitor opens for DC. The diode is forward biased.",
+          "Using 0.6 V drop gives 0.94 mA. Incremental resistance is about 26.6 Ω.",
+          "If the incremental resistance is included in the piecewise-linear DC series model, I_D≈9.4/(10000+26.6)=0.9375 mA. Option D matches."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-ANALOG-G25T1-Q15",
+      "sourceId": "ACE Analog Electronics G25T1 Q15",
+      "branch": "ACE ECE",
+      "questionNumber": 15,
+      "subject": "Analog Electronics",
+      "topic": "LC oscillator Barkhausen criterion",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "type": "NAT",
+      "marks": 2,
+      "officialKey": "8.89 to 8.91",
+      "stem": "Find Rₓ in kΩ required to maintain oscillations. Amplifier modeled by input resistance 2 kΩ and controlled voltage source 10Vᵢ with series output resistance 100 Ω. Output feeds input through Rₓ. A parallel 2 kΩ, L and C connect input node to ground.",
+      "options": [],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE Analog Electronics G25T1 photographs; diagram transcribed into circuit description. No official ACE key supplied.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "LC oscillator Barkhausen criterion",
+        "mathFormula": "10\\frac{1\\,\\mathrm{k}\\Omega}{100\\,\\Omega+R_x+1\\,\\mathrm{k}\\Omega}=1",
+        "steps": [
+          "At parallel resonance L and C admittances cancel.",
+          "The two 2 kΩ shunt resistances give 1 kΩ total.",
+          "Barkhausen unity loop gain requires total series-plus-load resistance 10 kΩ. Rₓ=8.9 kΩ."
+        ],
+        "reference": "Independently derived from uploaded ACE G25T1 photograph; not checked against ACE key."
+      }
+    }
+  ]
+}
