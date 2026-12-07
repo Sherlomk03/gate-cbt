@@ -1,0 +1,586 @@
+{
+  "testCode": "G26DC",
+  "subject": "Electrical Machines",
+  "subsubject": "DC Machines",
+  "branch": "EE",
+  "questionCount": 15,
+  "totalMarks": 25,
+  "durationMinutes": 30,
+  "questions": [
+    {
+      "id": "ACE-DC-G26DC-Q01",
+      "sourceId": "ACE DC Machines G26DC Q1",
+      "branch": "ACE EE",
+      "questionNumber": 1,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Speed characteristics",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "requires_ace_key_or_clarification",
+      "selectionEligible": false,
+      "selectionEligibleForFuture": false,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKey": "",
+      "provisionalKey": "C",
+      "stem": "Which DC motor has highest full load speed?",
+      "options": [
+        "Shunt motor",
+        "Cumulative compound motor",
+        "Differential compound motor",
+        "Series motor"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "pending_verification",
+        "concept": "Speed characteristics",
+        "mathFormula": "N\\propto\\frac{V-I_aR_a}{\\Phi}",
+        "steps": [
+          "Under the conventional comparison of similarly rated machines, differential compounding makes the series field oppose the shunt field.",
+          "The flux decreases as load rises, so speed tends to rise. Thus the expected textbook answer is differential compound motor.",
+          "An absolute comparison requires actual motor parameters."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q02",
+      "sourceId": "ACE DC Machines G26DC Q2",
+      "branch": "ACE EE",
+      "questionNumber": 2,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Dynamic braking",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKey": "A",
+      "stem": "During dynamic braking of motor, the supply to which terminals is disconnected?",
+      "options": [
+        "Armature",
+        "Field winding",
+        "Interpole winding",
+        "Compensating winding"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Dynamic braking",
+        "mathFormula": "I_a=\\frac{E_b}{R_a+R_b}",
+        "steps": [
+          "Disconnect the armature from its supply and connect it to a braking resistance.",
+          "With field excitation retained, the rotating armature generates voltage and braking current."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q03",
+      "sourceId": "ACE DC Machines G26DC Q3",
+      "branch": "ACE EE",
+      "questionNumber": 3,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Commutator construction",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKey": "C",
+      "stem": "Commutator segments are made up of",
+      "options": [
+        "Tungsten",
+        "Pure copper",
+        "Hard drawn copper",
+        "Hot copper"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Commutator construction",
+        "mathFormula": "",
+        "steps": [
+          "Commutator segments require good conductivity and mechanical wear resistance.",
+          "Hard-drawn copper is the conventional material."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q04",
+      "sourceId": "ACE DC Machines G26DC Q4",
+      "branch": "ACE EE",
+      "questionNumber": 4,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Series motor torque characteristics",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKey": "C",
+      "stem": "The torque vs armature current of a DC series motor after rated load will be",
+      "options": [
+        "Parabola",
+        "Ellipse",
+        "Linear",
+        "Hyperbola"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Series motor torque characteristics",
+        "mathFormula": "T=k\\Phi I_a",
+        "steps": [
+          "Below saturation, flux is approximately proportional to armature current, so torque is quadratic.",
+          "After rated load the magnetic circuit is assumed saturated; flux is nearly constant and torque approximately linear."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q05",
+      "sourceId": "ACE DC Machines G26DC Q5",
+      "branch": "ACE EE",
+      "questionNumber": 5,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Interpoles",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "MCQ",
+      "marks": 1,
+      "officialKey": "C",
+      "stem": "Interpoles are used mainly in",
+      "options": [
+        "Lap connected machine",
+        "Wave connected machine",
+        "Both (a) and (b)",
+        "Not used anywhere"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Interpoles",
+        "mathFormula": "",
+        "steps": [
+          "Interpoles provide commutating flux proportional to armature current.",
+          "They improve commutation in both lap and wave wound machines."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q06",
+      "sourceId": "ACE DC Machines G26DC Q6",
+      "branch": "ACE EE",
+      "questionNumber": 6,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Maximum developed mechanical power",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKey": "A;C",
+      "stem": "The condition for maximum mechanical power developed in DC motor is/are",
+      "options": [
+        "V = 2E_b",
+        "I_a = E_b/(2R_a)",
+        "I_a = V/(2R_a)",
+        "E_b = V/4"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Maximum developed mechanical power",
+        "mathFormula": "P_m=E_bI_a=(V-I_aR_a)I_a",
+        "steps": [
+          "Differentiate P_m with respect to I_a: V−2I_aR_a=0.",
+          "Hence I_a=V/(2R_a), E_b=V/2. The second derivative is negative.",
+          "Both A and C hold, neglecting brush drop and other losses."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q07",
+      "sourceId": "ACE DC Machines G26DC Q7",
+      "branch": "ACE EE",
+      "questionNumber": 7,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Eddy current losses and laminations",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "requires_ace_key_or_clarification",
+      "selectionEligible": false,
+      "selectionEligibleForFuture": false,
+      "type": "MSQ",
+      "marks": 2,
+      "officialKey": "",
+      "provisionalKey": "B;C",
+      "stem": "Which part of DC machines are laminated to reduce eddy current loss?",
+      "options": [
+        "Yoke",
+        "Field pole",
+        "Armature core",
+        "Commutator"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "pending_verification",
+        "concept": "Eddy current losses and laminations",
+        "mathFormula": "",
+        "steps": [
+          "Armature iron experiences alternating magnetic flux and is laminated.",
+          "Pole faces can also experience flux pulsation due to armature slots; field poles or pole shoes may be laminated.",
+          "Construction varies, so B and C are provisional; verify with ACE key before scored use."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q08",
+      "sourceId": "ACE DC Machines G26DC Q8",
+      "branch": "ACE EE",
+      "questionNumber": 8,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Lap and wave winding resistance",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "NAT",
+      "marks": 2,
+      "officialKey": "0.062 to 0.063",
+      "stem": "A 4 pole wave connected DC generator has a resistance of 0.5 Ω per parallel path. If it is reconnected to lap then its armature resistance will be",
+      "options": [],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Lap and wave winding resistance",
+        "mathFormula": "R_{a,lap}=\\frac{2(0.5)}{4^2}=0.0625\\,\\Omega",
+        "steps": [
+          "Simplex wave winding has two parallel paths; total conductor resistance is 2×0.5=1 Ω.",
+          "Simplex lap winding has four parallel paths, each 1/4 Ω.",
+          "Four equal paths in parallel give 0.0625 Ω."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q09",
+      "sourceId": "ACE DC Machines G26DC Q9",
+      "branch": "ACE EE",
+      "questionNumber": 9,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Separately excited generator load current",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "NAT",
+      "marks": 2,
+      "officialKey": "15 to 15",
+      "stem": "A 220 V DC separately excited generator has armature resistance of 0.4 Ω with an armature voltage of 226 V. Then the load current supplied by generator is ___ Amp.",
+      "options": [],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Separately excited generator load current",
+        "mathFormula": "I_L=I_a=\\frac{226-220}{0.4}=15\\,\\mathrm A",
+        "steps": [
+          "Use generator equation E_g=V_t+I_aR_a, neglecting brush drop.",
+          "The field is separately excited, so armature current equals load current."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q10",
+      "sourceId": "ACE DC Machines G26DC Q10",
+      "branch": "ACE EE",
+      "questionNumber": 10,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Brush shift and armature reaction",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "requires_ace_key_or_clarification",
+      "selectionEligible": false,
+      "selectionEligibleForFuture": false,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "",
+      "provisionalKey": "B",
+      "stem": "In a DC motor by shifting the brushes in its opposite direction which of the following increases?",
+      "options": [
+        "Spark at brush",
+        "Speed of motor",
+        "Armature current",
+        "Both (a) (b)"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "pending_verification",
+        "concept": "Brush shift and armature reaction",
+        "mathFormula": "N\\propto E_b/\\Phi",
+        "steps": [
+          "Interpreting opposite direction as shifting from GNA opposite to rotation, toward the motor MNA, the shift introduces a demagnetizing component.",
+          "Weakened flux tends to raise speed, all else equal; proper neutral-axis adjustment reduces sparking.",
+          "The question omits shift magnitude and initial brush position, so the expected answer B is provisional."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q11",
+      "sourceId": "ACE DC Machines G26DC Q11",
+      "branch": "ACE EE",
+      "questionNumber": 11,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Series motor torque-current relation",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "D",
+      "stem": "A DC series motor driving a load at a torque of 60 Nm by drawing a current of 20 A. If it is required a torque of 140 Nm then it should draw a current of ___ A.",
+      "options": [
+        "40",
+        "15",
+        "25",
+        "30"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Series motor torque-current relation",
+        "mathFormula": "I_2=20\\sqrt{140/60}=30.55\\,\\mathrm A",
+        "steps": [
+          "Assume unsaturated series motor, so flux is proportional to current and torque proportional to current squared.",
+          "Take the square root of torque ratio; nearest listed option is 30 A."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q12",
+      "sourceId": "ACE DC Machines G26DC Q12",
+      "branch": "ACE EE",
+      "questionNumber": 12,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Short-shunt compound generator",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "requires_ace_key_or_clarification",
+      "selectionEligible": false,
+      "selectionEligibleForFuture": false,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "",
+      "provisionalKey": "",
+      "stem": "A 260 V DC short shunt compound generator has armature resistance of 0.2 Ω, series resistance of 0.1 Ω and shunt resistance of 140 Ω. If it is supplying 200 A then its armature voltage is",
+      "options": [
+        "320",
+        "3240.4",
+        "322",
+        "322.4"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "pending_verification",
+        "concept": "Short-shunt compound generator",
+        "mathFormula": "E_g=260+200(0.1)+(200+280/140)(0.2)=320.4\\,\\mathrm V",
+        "steps": [
+          "The series field carries load current 200 A; short-shunt voltage is 260+20=280 V.",
+          "Shunt current is 280/140=2 A; armature current is 202 A.",
+          "Generated EMF is 280+202×0.2=320.4 V. Printed options appear to be 320, 3240.4, 322, 322.4; none exactly matches. A is closest but an official key or clearer photo is needed."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q13",
+      "sourceId": "ACE DC Machines G26DC Q13",
+      "branch": "ACE EE",
+      "questionNumber": 13,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Self-excitation and reversal",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "requires_ace_key_or_clarification",
+      "selectionEligible": false,
+      "selectionEligibleForFuture": false,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "",
+      "provisionalKey": "C",
+      "stem": "A 270 V DC shunt generator producing a rated voltage at 1240 rpm. If its direction of rotation is reversed and rotating at 1400 rpm then the voltage induced is ___ volts.",
+      "options": [
+        "−270",
+        "+270",
+        "Zero",
+        "−300"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "pending_verification",
+        "concept": "Self-excitation and reversal",
+        "mathFormula": "",
+        "steps": [
+          "For a self-excited shunt generator, reversing rotation without changing field connections reverses the residual induced EMF.",
+          "The resulting field current opposes residual magnetism, so voltage fails to build up.",
+          "The conventional answer is zero, neglecting the small residual voltage."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q14",
+      "sourceId": "ACE DC Machines G26DC Q14",
+      "branch": "ACE EE",
+      "questionNumber": 14,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Generated EMF in lap winding",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "independently_solved_not_official_key",
+      "selectionEligible": true,
+      "selectionEligibleForFuture": true,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "A",
+      "stem": "A 8-pole, lap connected DC generator has 32 slots with two layer of each coil 8 turns. If the flux per pole is 40 mWb and rotating 20 rps then calculate armature voltage.",
+      "options": [
+        "409.6",
+        "204.8",
+        "102.4",
+        "60.4"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Generated EMF in lap winding",
+        "mathFormula": "E_g=\\frac{P\\Phi Zn}{A}=0.04(32\\times 2\\times8)(20)=409.6\\,\\mathrm V",
+        "steps": [
+          "A double-layer winding has 32 coils, each with 8 turns, so Z=512 conductors.",
+          "Simplex lap winding has A=P=8.",
+          "Substitute flux in Wb and rotational speed in revolutions per second."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    },
+    {
+      "id": "ACE-DC-G26DC-Q15",
+      "sourceId": "ACE DC Machines G26DC Q15",
+      "branch": "ACE EE",
+      "questionNumber": 15,
+      "subject": "Electrical Machines",
+      "topic": "DC Machines · Armature reaction and flux distribution",
+      "classificationStatus": "user_supplied_classroom_test",
+      "sourceType": "ace_classroom",
+      "officialGatePYQ": false,
+      "answerStatus": "requires_ace_key_or_clarification",
+      "selectionEligible": false,
+      "selectionEligibleForFuture": false,
+      "type": "MCQ",
+      "marks": 2,
+      "officialKey": "",
+      "provisionalKey": "",
+      "stem": "Which of the following is not correct in a DC motor?",
+      "options": [
+        "Due to armature reaction, MNA shifted in its opposite direction",
+        "The shape of main flux is saddle",
+        "The flux density increases at leading pole tip",
+        "The armature mmf is triangular"
+      ],
+      "imagePath": null,
+      "paperUrl": null,
+      "keyUrl": null,
+      "sourceNote": "User-uploaded ACE G26DC classroom test photos; transcribed; no official ACE answer key provided.",
+      "verifiedSolution": {
+        "status": "pending_verification",
+        "concept": "Armature reaction and flux distribution",
+        "mathFormula": "",
+        "steps": [
+          "In the usual motor convention MNA shifts opposite rotation and flux increases at the leading pole tip.",
+          "Ideal distributed armature MMF is triangular. Main-field flux shape depends on pole geometry and the intended definition of 'main flux'.",
+          "Option B is a possible intended answer, but the wording is ambiguous and no ACE answer key is available."
+        ],
+        "reference": "Independently derived from uploaded ACE G26DC question; not checked against ACE key."
+      }
+    }
+  ]
+}
