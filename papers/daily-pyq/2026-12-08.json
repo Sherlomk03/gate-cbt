@@ -50,7 +50,17 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "sourceId": "GATE 2026 EE Q35",
-      "questionNumber": 35
+      "questionNumber": 35,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Skew-symmetric quadratic form",
+        "mathFormula": "x^TAx=(x^TAx)^T=x^TA^Tx=-x^TAx=0",
+        "steps": [
+          "The quadratic form is a real scalar, hence unchanged by transpose.",
+          "Since Aᵀ=−A, the scalar equals its negative, so it must be zero."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf#page=31 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 49,
@@ -79,7 +89,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "sourceId": "GATE 2026 EE Q49",
-      "questionNumber": 49
+      "questionNumber": 49,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Dimension and linear dependence",
+        "mathFormula": "\\operatorname{rank}(A)\\le n<p",
+        "steps": [
+          "Place the p vectors as columns of an n×p matrix.",
+          "When p>n, the rank is less than the number of columns; rank-nullity gives a nonzero null vector.",
+          "Hence the columns are dependent. If p≤n, independence is possible but not guaranteed."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf#page=45 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 31,
@@ -108,7 +129,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
       "sourceId": "GATE 2022 EC Q31",
-      "questionNumber": 31
+      "questionNumber": 31,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Median from frequency distribution",
+        "mathFormula": "N=100,\\quad \\mathrm{median}=(x_{50}+x_{51})/2=4",
+        "steps": [
+          "From the graph, frequencies for 0 through 10 wickets are 5,7,8,25,20,17,8,4,3,2,1. Their sum is 100.",
+          "Cumulative frequency through 3 wickets is 45; through 4 wickets is 65.",
+          "Both central observations, positions 50 and 51, are 4."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf#page=27 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 11,
@@ -137,7 +169,17 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q11",
-      "questionNumber": 11
+      "questionNumber": 11,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Least-squares projection",
+        "mathFormula": "\\alpha=\\frac{v_2^Tv_1}{v_2^Tv_2}=\\frac4{14}=\\frac27",
+        "steps": [
+          "At the minimum the error vector is orthogonal to v₂.",
+          "The numerator is 2×1+1×2+3×0=4 and denominator is 4+1+9=14."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf#page=9 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 14,
@@ -166,7 +208,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q14",
-      "questionNumber": 14
+      "questionNumber": 14,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Residue theorem",
+        "mathFormula": "\\oint_C\\frac{z+2}{z^2+2z+2}\\,dz=2\\pi j\\frac{1+j}{2j}=\\pi(1+j)",
+        "steps": [
+          "Factor denominator as (z+1−j)(z+1+j).",
+          "The circle centered at −1+j with radius 1/2 contains only the pole −1+j.",
+          "At this pole the residue is (1+j)/(2j). Multiply by 2πj."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf#page=10 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 38,
@@ -195,7 +248,17 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q38",
-      "questionNumber": 38
+      "questionNumber": 38,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Trace of outer product",
+        "mathFormula": "\\operatorname{tr}(xx^T)=\\sum_{i=1}^n x_i^2=x^Tx=l^2",
+        "steps": [
+          "Diagonal entries of xxᵀ are squares of the vector components.",
+          "Summing them yields the squared Euclidean length."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf#page=25 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 43,
@@ -225,7 +288,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf",
       "sourceId": "GATE 2024 EC Q43",
-      "questionNumber": 43
+      "questionNumber": 43,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Removable singularity and residue",
+        "mathFormula": "\\oint_{|z|=3}\\frac{\\sin(\\pi z)}{z^2(z-2)}dz=2\\pi j(-\\pi/2)=-j\\pi^2",
+        "steps": [
+          "At z=2, sin(2π)=0 cancels the simple denominator zero, making the singularity removable.",
+          "Near zero, sin(πz)=πz+O(z³), so the residue is lim z→0 sin(πz)/[z(z−2)]=−π/2.",
+          "Apply the residue theorem for the positive contour orientation."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf#page=32 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 59,
@@ -254,7 +328,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EC_Keys.pdf",
       "sourceId": "GATE 2025 EC Q59",
-      "questionNumber": 59
+      "questionNumber": 59,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Minimum Euclidean norm",
+        "mathFormula": "\\min_x\\sqrt{x^2+(x-3\\sqrt2)^2}=3",
+        "steps": [
+          "Minimize the squared norm: 2x²−6√2 x+18.",
+          "Derivative 4x−6√2=0 gives x=3√2/2.",
+          "The squared norm there is 9, so the norm is 3."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf#page=50 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 26,
@@ -283,7 +368,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q26",
-      "questionNumber": 26
+      "questionNumber": 26,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Determinant and invertibility",
+        "mathFormula": "\\det M=5b+a+3",
+        "steps": [
+          "Expand by first row: 6b−b+(a+3).",
+          "A: 0; B: 6; C: 0; D: −11.5.",
+          "Only B and D are invertible."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf#page=26 ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "2025-EE-Q13",
@@ -307,7 +403,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EE_Keys.pdf",
       "pdfPage": 12,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Rank and consistency",
+        "mathFormula": "x_2=x_3=t,\\quad x_1=1/3-2t",
+        "steps": [
+          "Second row is minus the first and its right-hand side is also the negative.",
+          "Third equation gives x₂−x₃=0. Substitute into the first equation.",
+          "One free real parameter remains: infinitely many solutions."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf#page=12 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 35,
@@ -336,7 +443,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q35",
-      "questionNumber": 35
+      "questionNumber": 35,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Inductor continuity and natural response",
+        "mathFormula": "i_L(t)=2e^{-2t}\\,\\mathrm A,\\quad |v_R(t)|=4e^{-2t}\\,\\mathrm V",
+        "steps": [
+          "Before opening, the inductor is a short in DC steady state. Its current is 2 V/1 Ω=2 A.",
+          "After the switch opens, the inductor discharges through the 2 Ω resistor, so τ=L/R=0.5 s.",
+          "Current continuity gives the maximum resistor voltage magnitude at t=0+: 4 V."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf#page=23 ; cross-check: https://www.studyloaf.com/ece/pyq/2023 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 31,
@@ -365,7 +483,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf",
       "sourceId": "GATE 2024 EC Q31",
-      "questionNumber": 31
+      "questionNumber": 31,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Supernode KCL",
+        "mathFormula": "V_B-V_A=1000I_0=V_A,\\quad I_0+I_x=3\\,\\mathrm{mA}",
+        "steps": [
+          "The left 1 kΩ resistor gives I₀=V_A/1000. The dependent source makes V_B=2V_A.",
+          "Apply KCL to the supernode enclosing both top nodes: 5 mA=I₀+2 mA+Iₓ.",
+          "Since Iₓ=2I₀, I₀=1 mA and Iₓ=2 mA."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf#page=25 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 39,
@@ -394,7 +523,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q39",
-      "questionNumber": 39
+      "questionNumber": 39,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Complementary current phase angles",
+        "mathFormula": "\\tan\\theta_1\\tan\\theta_2=\\frac{1}{\\omega CR_C}\\frac{\\omega L}{R_L}=1",
+        "steps": [
+          "For the series RC branch the current leads by arctan(1/ωCR_C); the series RL current lags by arctan(ωL/R_L).",
+          "Their angles sum to 90°, hence the tangent product is unity.",
+          "R_C R_L=L/C=1 Ω²."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf#page=36 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 13,
@@ -423,7 +563,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
       "sourceId": "GATE 2022 EC Q13",
-      "questionNumber": 13
+      "questionNumber": 13,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Node voltage and KCL",
+        "mathFormula": "\\frac{5-v}{2} +1=\\frac v2\\quad\\Rightarrow v=3.5\\,\\mathrm V",
+        "steps": [
+          "Use kΩ and mA. The right-hand current source forces 1 mA into the middle node.",
+          "KCL gives the displayed equation.",
+          "The requested current is (5−3.5)/2=0.75 mA."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf#page=11 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 14,
@@ -452,7 +603,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
       "sourceId": "GATE 2022 EC Q14",
-      "questionNumber": 14
+      "questionNumber": 14,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Floating circuit and single connection",
+        "mathFormula": "I=0",
+        "steps": [
+          "The two otherwise independent loops share only one connecting resistor; their lower terminals are not connected.",
+          "Enclose the right-hand circuit in a boundary. There is only one branch crossing that boundary.",
+          "KCL requires net current into the right-hand circuit to vanish. Therefore the 10 Ω resistor carries zero current."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf#page=12 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 38,
@@ -481,7 +643,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
       "sourceId": "GATE 2022 EC Q38",
-      "questionNumber": 38
+      "questionNumber": 38,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Impedance locus endpoints",
+        "mathFormula": "Z(j\\omega)=R_1+\\frac{R_2}{1+j\\omega R_2C}",
+        "steps": [
+          "At zero frequency the capacitor is open, so Z(0)=R₁+R₂=5 kΩ from the graph.",
+          "At infinite frequency the capacitor shorts R₂, giving Z(∞)=R₁=2 kΩ.",
+          "Subtract to find R₂=3 kΩ."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf#page=31 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 39,
@@ -510,7 +683,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
       "sourceId": "GATE 2022 EC Q39",
-      "questionNumber": 39
+      "questionNumber": 39,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Sinusoidal impedance and phase",
+        "mathFormula": "Z_{total}=1+j,\\quad Z=j\\omega L=j",
+        "steps": [
+          "The current graph has amplitude 1/√2 A and crosses zero with positive slope at t=π/4, so current lags sin(t) by π/4.",
+          "Total impedance magnitude is √2 and phase is +45°; therefore it is 1+j Ω.",
+          "Subtract the series 1 Ω resistor. Since ω=1 rad/s, L=1 H."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf#page=32 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 54,
@@ -539,7 +723,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
       "sourceId": "GATE 2022 EC Q54",
-      "questionNumber": 54
+      "questionNumber": 54,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Thevenin equivalent and sign convention",
+        "mathFormula": "V_2=5+250I_2=10-1000I_2\\Rightarrow I_2=4\\,\\mathrm{mA}",
+        "steps": [
+          "Port 2 open-circuit voltage is 5 V. The graph slope gives output resistance (5−4)/0.004=250 Ω.",
+          "With I₂ defined into the two-port, its terminal equation is V₂=5+250I₂.",
+          "The replacement load is a 10 V source in series with 1 kΩ; current leaving that source toward the two-port is I₂, so V₂=10−1000I₂.",
+          "Equate voltages: 1250I₂=5 V."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf#page=46 ; cross-check: https://iaeacademy.in/study/networks/theorems ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 32,
@@ -568,7 +764,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q32",
-      "questionNumber": 32
+      "questionNumber": 32,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Nodal analysis",
+        "mathFormula": "2v_A-v_B=1,\\quad 6v_B-v_A=1",
+        "steps": [
+          "Use kΩ and mA. At node A, (v_A−2)/2+v_A/2+(v_A−v_B)/1+1−1=0.",
+          "At node B, (v_B−v_A)/1+v_B/0.2−1=0.",
+          "Solve to obtain v_B=3/11 V. Current through 200 Ω is (3/11)/0.2=15/11 mA≈1.36 mA."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf#page=22 ; cross-check: https://gate.iitk.ac.in/GATE2023/doc/papers/2023/EC_GATE2023.pdf ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 33,
@@ -597,7 +804,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q33",
-      "questionNumber": 33
+      "questionNumber": 33,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Output resistance from Y parameters",
+        "mathFormula": "Y_{out}=y_{22}-\\frac{y_{21}y_{12}}{y_{11}+1/R_s}=0.0125\\,\\mathrm S",
+        "steps": [
+          "Deactivate the ideal input voltage source; port 1 is terminated by 10 Ω.",
+          "With test voltage V₂, (y₁₁+0.1)V₁+y₁₂V₂=0. Substitute V₁ in the port-2 equation.",
+          "Y_out=0.013333−0.0001/0.12=0.0125 S. The real matched load is 1/Y_out=80 Ω."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf#page=22 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 40,
@@ -626,7 +844,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
       "sourceId": "GATE 2023 EC Q40",
-      "questionNumber": 40
+      "questionNumber": 40,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Antiparallel diode piecewise transfer",
+        "mathFormula": "v_o=\\begin{cases}v_i+0.7&v_i<0.3\\\\1&0.3\\le v_i\\le1.7\\\\v_i-0.7&v_i>1.7\\end{cases}",
+        "steps": [
+          "With both diodes off, the output resistor pulls V_OUT to the 1 V reference.",
+          "Diodes are off while |V_IN−1|≤0.7, i.e. input between 0.3 V and 1.7 V.",
+          "Below 0.3 V the reverse-facing diode conducts so V_OUT=V_IN+0.7; above 1.7 V the forward-facing diode conducts so V_OUT=V_IN−0.7.",
+          "The flat central segment is at 1 V, matching A."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf#page=27 ; cross-check: https://siliconverify.com/blogs/analog/gate-ec-diode-circuits-clippers-clampers-rectifiers ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 17,
@@ -656,7 +886,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf",
       "sourceId": "GATE 2024 EC Q17",
-      "questionNumber": 17
+      "questionNumber": 17,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "MOS small-signal input impedance",
+        "mathFormula": "Z_{in}=\\frac{1}{sC_1}+\\frac{1}{sC_L}+\\frac{g_m}{s^2C_1C_L}",
+        "steps": [
+          "Let input voltage be v_g and source voltage v_s. Input current is i=sC₁(v_g−v_s).",
+          "KCL at source gives sC_L v_s=(sC₁+g_m)(v_g−v_s).",
+          "Therefore v_s/i=(sC₁+g_m)/(s²C₁C_L); add (v_g−v_s)/i=1/(sC₁).",
+          "Set s=jω so the g_m term is negative real. Option A."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf#page=15 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 22,
@@ -685,7 +927,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf",
       "sourceId": "GATE 2024 EC Q22",
-      "questionNumber": 22
+      "questionNumber": 22,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Carrier concentration versus reciprocal temperature",
+        "mathFormula": "n\\approx N_D\\quad\\text{in the extrinsic region}",
+        "steps": [
+          "At high temperature (small 1/T), intrinsic generation raises electron concentration sharply.",
+          "At intermediate temperature, nearly all donors are ionized and n≈N_D: a plateau.",
+          "At low temperature (large 1/T), donor freeze-out reduces free electrons. Only plot A includes all three regimes."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf#page=19 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 50,
@@ -714,7 +967,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf",
       "sourceId": "GATE 2024 EC Q50",
-      "questionNumber": 50
+      "questionNumber": 50,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "RC oscillator and Barkhausen criterion",
+        "mathFormula": "\\beta(s)=\\frac{sRC}{1+3sRC+(sRC)^2},\\quad A=1+R_1/R",
+        "steps": [
+          "Let x=sRC, v_a be the node after the series capacitor, and v_b the feedback voltage. Output-node KCL gives v_a=(1+x)v_b.",
+          "At v_a, x(v_o−v_a)=v_a+(v_a−v_b). Thus β=v_b/v_o=x/(1+3x+x²).",
+          "At ωRC=1, β=1/3 with zero phase.",
+          "Unity loop gain requires A=3, so R₁=2R and f₀=1/(2πRC)."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf#page=38 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 51,
@@ -744,7 +1009,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf",
       "sourceId": "GATE 2024 EC Q51",
-      "questionNumber": 51
+      "questionNumber": 51,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Diode-connected MOS bias and source attenuation",
+        "mathFormula": "\\left|\\frac{v_o}{v_{in}}\\right|=g_{m2}R_D\\frac{R_B+1/g_{m1}}{R_S+R_B+1/g_{m1}}",
+        "steps": [
+          "For AC, the ideal current source is open, V_DD is ground and C₁ is short.",
+          "Diode-connected M₁ presents resistance 1/g_m1. The gate of M₂ draws no current; input termination is R_B+1/g_m1.",
+          "Apply the divider with R_S and multiply by the common-source gain magnitude g_m2 R_D."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf#page=39 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 30,
@@ -773,7 +1049,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EC_Keys.pdf",
       "sourceId": "GATE 2025 EC Q30",
-      "questionNumber": 30
+      "questionNumber": 30,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "MOSFET amplifier properties",
+        "mathFormula": "A_{v,CS}<0,\\quad A_{v,CD}>0,\\quad R_{in,CS}\\to\\infty",
+        "steps": [
+          "An ideal MOS gate draws no DC or small-signal current; a common-source gate input has infinite resistance.",
+          "A common-gate input is at the source, giving finite resistance approximately 1/g_m.",
+          "Common-source voltage gain is negative; common-drain (source follower) gain is positive. B and D."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf#page=28 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 17,
@@ -802,7 +1089,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q17",
-      "questionNumber": 17
+      "questionNumber": 17,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Non-inverting op-amp gain",
+        "mathFormula": "V_{o,closed}/x=\\frac{1+2/1}{1+3/1}=\\frac34",
+        "steps": [
+          "Open switch: feedback resistance is 3 kΩ and ground resistor is 1 kΩ, so x=4 V.",
+          "Closed switch bypasses the 1 kΩ feedback resistor, leaving 2 kΩ. Gain becomes 3 and output 3 V.",
+          "The required output is 3x/4."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf#page=17 ; cross-check: https://www.studyloaf.com/ece/pyq/2026 ; independently derived and matched to recorded key."
+      }
     },
     {
       "number": 25,
@@ -831,7 +1129,17 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
       "sourceId": "GATE 2026 EC Q25",
-      "questionNumber": 25
+      "questionNumber": 25,
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Quasi-Fermi energy separation",
+        "mathFormula": "E_{Fn}-E_{Fp}=qV_F=2\\,\\mathrm{eV}",
+        "steps": [
+          "Forward bias produces a quasi-Fermi level separation equal to charge times applied voltage under the ideal junction relation.",
+          "An electron charge times 2 V is 2 eV. Voltage alone is not an energy unit."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf#page=25 ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "ACE-ANALOG-G25T1-Q07",
@@ -1002,7 +1310,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EE_Keys.pdf",
       "pdfPage": 25,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Synchronous motor phasor and mechanical angle",
+        "mathFormula": "I=\\frac{2(3300/\\sqrt3)\\sin(4^\\circ/2)}{2}=66.49\\,\\mathrm A",
+        "steps": [
+          "Electrical angle is pole-pairs times mechanical angle: 2×2°=4°.",
+          "For a star motor, phase voltage and excitation EMF magnitude are 3300/√3 V. The motor EMF lags terminal voltage by 4°.",
+          "The magnitude of their difference is 2V_phase sin(δ/2); divide by synchronous reactance 2 Ω."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf#page=25 ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "2025-EE-Q43",
@@ -1026,7 +1345,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EE_Keys.pdf",
       "pdfPage": 32,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Star-delta current transformation",
+        "mathFormula": "I_a=2I_A,\\quad I_{ad}=I_a-I_c=\\sqrt3 I_a e^{-j30^\\circ}",
+        "steps": [
+          "Primary star line current equals winding current. The 2:1 turns ratio gives secondary winding current twice the primary current.",
+          "With the shown winding directions and abc sequence, I_c=I_a∠120°. KCL at terminal a gives I_ad=I_a−I_c.",
+          "Since 1−e^{j120°}=√3∠−30°, I_ad has magnitude 2√3|I_A| and lags by 30°. Option A."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf#page=32 ; cross-check: https://www.madeeasy.in/uploads/examsolution/538ufrep_ee_gate2025_solutions.pdf ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "2023-EE-Q30",
@@ -1050,7 +1380,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2023/ee_2023.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EE_ANS_GATE2023.pdf",
       "pdfPage": 24,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Separately excited DC motor speed",
+        "mathFormula": "N_2=1500\\frac{360-15(1.2)}{400-15(1.2)}=1342.93\\,\\mathrm{rpm}",
+        "steps": [
+          "Field current unchanged means constant flux; constant load torque means armature current remains 15 A.",
+          "Initial back EMF is 382 V and new supply is 360 V, giving new back EMF 342 V.",
+          "Speed is proportional to back EMF. Rounded result 1343 rpm."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2023/ee_2023.pdf#page=24 ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "2022-EE-Q63",
@@ -1074,7 +1415,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ee_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ee_2022.pdf",
       "pdfPage": 36,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Energy during acceleration",
+        "mathFormula": "W=\\tfrac12J(\\omega_2^2-\\omega_1^2)+T_L\\frac{\\omega_1+\\omega_2}{2}\\Delta t\\approx1732\\,\\mathrm J",
+        "steps": [
+          "Convert speeds: ω₁=1000×2π/60 and ω₂=1500×2π/60 rad/s.",
+          "Increase in kinetic energy is about 685.4 J.",
+          "Load work over the linear ramp is 2×4×(ω₁+ω₂)/2≈1047.2 J.",
+          "Total consumed energy with losses neglected is about 1733 J. The recorded key also accepts 675–700 J (kinetic-only); total energy including load work is physically appropriate for the stated question."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2022/ee_2022.pdf#page=36 ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "2026-EE-Q17",
@@ -1098,7 +1451,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "pdfPage": 16,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Autotransformer kVA",
+        "mathFormula": "S_{auto}=S_{two}\\frac{V_{total}}{V_{series}}=15\\frac{1320}{220}=90\\,\\mathrm{kVA}",
+        "steps": [
+          "Connect the 220 V winding in series-aiding with the 1100 V winding.",
+          "Rated current of the series winding is 15000/220 A, which is the high-side line current.",
+          "Multiply by 1320 V to obtain 90 kVA."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf#page=16 ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "2025-EE-Q26",
@@ -1122,7 +1486,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EE_Keys.pdf",
       "pdfPage": 21,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Minimum acceleration time",
+        "mathFormula": "J\\frac{d\\omega}{dt}=T_{em}-T_L,\\quad t=\\int\\frac{J\\,d\\omega}{T_{em}-T_L}",
+        "steps": [
+          "For a given speed, maximizing developed torque maximizes acceleration.",
+          "The upper boundary Q–R of the permitted region provides the largest feasible torque over the acceleration interval.",
+          "At the final speed reduce torque to match the load at S. Path O–Q–R–S minimizes time."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf#page=21 ; cross-check: https://gate2025.iitr.ac.in/doc/2025/2025_QP/EE.pdf ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "2026-EE-Q59",
@@ -1146,7 +1521,19 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
       "pdfPage": 54,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Rotor resistance and slip at constant torque",
+        "mathFormula": "\\frac{R_2}{s_1}=\\frac{R_2+0.27}{s_2}\\Rightarrow R_2=0.09\\,\\Omega",
+        "steps": [
+          "Synchronous speed=120×50/4=1500 rpm.",
+          "Initial slip=(1500−1476)/1500=0.016; new slip=(1500−1404)/1500=0.064.",
+          "On the normal stable operating branch, equal torque at fixed supply corresponds to equal R₂/s in the equivalent circuit.",
+          "Thus 0.064R₂=0.016(R₂+0.27), giving 0.09 Ω."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf#page=54 ; independently derived and matched to recorded key."
+      }
     },
     {
       "id": "2022-EE-Q35",
@@ -1170,7 +1557,18 @@
       "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2022/ee_2022.pdf",
       "keyUrl": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ee_2022.pdf",
       "pdfPage": 20,
-      "imageAuditStatus": "automatic_boundary_needs_visual_review"
+      "imageAuditStatus": "automatic_boundary_needs_visual_review",
+      "verifiedSolution": {
+        "status": "verified",
+        "concept": "Slip and speed",
+        "mathFormula": "s=f_r/f_s=1/40,\\quad N=(1-s)\\frac{120f_s}{P}=585\\,\\mathrm{rpm}",
+        "steps": [
+          "Synchronous speed for 40 Hz and 8 poles is 600 rpm.",
+          "Slip is 0.025, using normal motoring operation.",
+          "Rotor speed is 600×0.975=585 rpm."
+        ],
+        "reference": "https://gate2026.iitg.ac.in/doc/download/2022/ee_2022.pdf#page=20 ; independently derived and matched to recorded key."
+      }
     }
   ],
   "revisionId": "2026-12-08-ace-analog-dc-v2",
