@@ -1,27 +1,31 @@
-# GATE 2027 CBT (PYQ-first)
+# GATE 2027 CBT
 
-A standalone browser-based question-paper interface with a date-indexed paper feed, per-paper answers, paper history, topic-wise mistakes and revision filters.
+Browser-based GATE EE/EC practice workspace with a date-indexed daily paper reader, historical question library, answer grading, paper history and topic-wise revision.
 
-## Hosting
+## Open the website
 
-GitHub Pages: Settings → Pages → Source: **GitHub Actions**. Then use Actions → **Publish GATE CBT website (verified paper library)** → Run workflow (if no deployment started automatically). The project URL will be `https://sherlomk03.github.io/gate-cbt/` after successful deployment.
+- Daily CBT: https://sherlomk03.github.io/gate-cbt/daily-pyq.html
+- Subject/topic PYQ library: https://sherlomk03.github.io/gate-cbt/pyq-library.html
+- Dashboard: https://sherlomk03.github.io/gate-cbt/
 
-## Important question-source integrity
+## Daily paper data contract
 
-The 20 November 2026 seed paper is imported from previous ChatGPT practice and **is not independently verified against the official paper and final key in this build**. It is **not** a bank of 40 authenticated PYQs and does not carry answer keys for automatic grading. Previous practice summaries are not complete paper records. The app must not imply verified provenance for records without the official source and matched key.
+The daily reader loads its manifest from `papers/daily-pyq/manifest.json` and each paper from `papers/daily-pyq/<YYYY-MM-DD>.json`. A date is available only when its JSON is present and listed in that manifest. The reader selects the latest listed paper when today's date has not been published; it does not generate replacement questions.
 
-**Automatic question generation is disabled.** No daily original-only generator is deployed. To add a new paper, audit each historical question against the corresponding official master paper and final key, create `papers/YYYY-MM-DD.json`, and add an entry in `papers/manifest.json`. The hosted site can then load the new paper. Automatic 8 AM IST updates require a populated audited PYQ bank and a separate scheduled selector workflow.
+Each daily paper is expected to contain exactly 40 questions: 10 Engineering Mathematics, 10 Network Theory and 10 from each of the two scheduled technical subjects. General Aptitude is excluded. Official GATE questions must retain their original source image, year, branch, question number, marks, type and matched official key. User-provided ACE classroom questions, when eligible, must remain explicitly labelled as ACE and use independently checked solutions; they are not official GATE PYQs.
+
+Do not add AI-generated or memory-reconstructed questions to the daily paper. Do not claim a paper, source year, answer-key match, image audit, branch ratio or repeat audit unless the underlying records have been checked. Subject/topic labels may be provisional and should be treated accordingly.
+
+## Current publishing state (checked 15 December 2026)
+
+The daily manifest currently lists 12 December 2026 as its newest paper. The dated JSON files for 13, 14 and 15 December 2026 are not present in the repository. The 12 December paper is therefore the latest available paper; it must not be described as today's paper. No missing paper is backfilled with generated questions.
+
+The separate `papers/manifest.json` file is a legacy manifest. The daily CBT reader does not use it.
+
+## Hosting and deployment
+
+GitHub Pages is configured through GitHub Actions. The workflow `.github/workflows/deploy.yml` runs validation scripts before deployment. A successful repository commit is not proof that Pages has finished deploying; verify the public page after the Actions deployment completes.
 
 ## Local progress and privacy
 
-Answers and history are stored in browser localStorage for that browser and site. They are not synced across browsers/devices and do not follow automatically from a previously opened file:// version of the app. Use Settings → Download complete backup to safeguard local progress. Do not commit personal backups or API secrets to this public repository.
-
-## Features
-
-- 40-question, four-subject test interface with MCQ, MSQ and numerical answer controls
-- Question palette, mark-for-review and subject navigation
-- Per-paper browser autosave, dated history and filtering by subject/topic
-- Topic-wise wrong and skipped question review where usable answer keys are present
-- Date-based paper manifest for future reviewed releases
-
-This is an initial deployment, **not** a fully automated verified-PYQ publishing service or cross-device account-backed progress service.
+Answers and history are stored in browser `localStorage` for that browser and site. They are not synced across browsers/devices. Use Settings → Download complete backup to safeguard local progress. Do not commit personal backups or API secrets to this public repository.
